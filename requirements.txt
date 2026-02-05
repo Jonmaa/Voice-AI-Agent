@@ -1,0 +1,44 @@
+# ============================================
+# VOICE AI AGENT PROJECT DEPENDENCIES
+# ============================================
+# Install with: pip install -r requirements.txt
+
+# ---- SPEECH TO TEXT ----
+# Whisper: OpenAI's model for voice transcription
+# It's OPEN SOURCE and runs LOCALLY (free!)
+openai-whisper>=20231117
+
+# SoundDevice: To capture audio from microphone
+sounddevice>=0.4.6
+
+# SoundFile: To save/read audio files
+soundfile>=0.12.1
+
+# ---- LLM AND AGENTS ----
+# LangChain: Framework for creating AI agents
+# Allows connecting LLMs with tools (function calling)
+langchain>=1.0.0
+langchain-community>=0.0.10
+langchain-ollama>=0.1.0
+langgraph>=0.2.0
+
+# ---- TEXT TO SPEECH ----
+# pyttsx3: Offline voice synthesis (uses Windows/Mac/Linux engine)
+pyttsx3>=2.90
+
+# ---- AGENT TOOLS ----
+# Requests: To make HTTP requests (weather APIs, etc.)
+requests>=2.31.0
+
+# Wikipedia: To search information on Wikipedia
+wikipedia>=1.4.0
+
+# DuckDuckGo Search: Free web search (no API key needed!)
+ddgs>=4.0.0
+
+# ---- UTILITIES ----
+# NumPy: Numerical operations (required for audio)
+numpy>=1.24.0
+
+# SymPy: Safe mathematical expression evaluation (production-ready)
+sympy>=1.12
